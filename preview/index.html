@@ -267,6 +267,16 @@ footer img{width:110px;height:auto}
 .wm small{font:600 .56rem var(--sc-font-text);letter-spacing:.32em;text-transform:uppercase;margin-top:4px;color:#DCE6F5}
 @media (max-width:820px){.top__logo .spin{width:40px;height:40px}.top__logo .spin img{width:36px}.wm b{font-size:1.25rem}}
 
+/* top bar: light blue, logo in navy and white */
+.top,.top.solid{background:var(--sky)}
+.top.solid{box-shadow:0 8px 24px -14px rgba(1,27,81,.55)}
+.wm b{color:#fff}.wm i{color:var(--navy)}.wm small{color:var(--navy)}
+.top__nav a{color:#fff;font-weight:600;opacity:1}
+@media (hover:hover) and (pointer:fine){.top__nav a:hover{text-decoration-color:var(--navy)}}
+.top .btn{background:var(--navy);color:#fff}
+@media (hover:hover) and (pointer:fine){.top .btn:hover{background:#0B2A6B}}
+.top :focus-visible{outline-color:#fff}
+
 /* ---------- phones: the split turns on its side ---------- */
 @media (max-width:820px){
   .chip{top:10px;font-size:.72rem}.chip span{padding:7px 11px}
@@ -306,7 +316,7 @@ footer img{width:110px;height:auto}
 <span data-sc-progress></span>
 <header class="top" id="top-bar">
   <div class="wrap top__in">
-    <a href="#top" class="top__logo" aria-label="LinkEdge Advisory Ltd, home"><span class="spin" aria-hidden="true"><img id="spin-mark" src="assets/mark-light.png" alt="" width="200" height="150"></span><span class="wm" aria-hidden="true"><b>Link<i>Edge</i></b><small>Advisory Ltd</small></span></a>
+    <a href="#top" class="top__logo" aria-label="LinkEdge Advisory Ltd, home"><span class="spin" aria-hidden="true"><img id="spin-mark" src="assets/mark-navy.png" alt="" width="200" height="150"></span><span class="wm" aria-hidden="true"><b>Link<i>Edge</i></b><small>Advisory Ltd</small></span></a>
     <nav class="top__nav" aria-label="Main"><a href="#services">Services</a><a href="#packages">Packages</a><a href="#team">Team</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
     <a class="btn btn--sm" href="#book">Book a consultation</a>
   </div>
@@ -321,7 +331,7 @@ footer img{width:110px;height:auto}
         <figure class="sl" style="--pos:50% 45%"><img src="assets/hero-sunset.jpg" alt="City centre at sunset" width="1680" height="945" loading="lazy"></figure>
       </div>
       <div class="hero2__copy wrap" data-sc-in data-sc-stagger="80">
-        <p class="kicker">Tax · Accounting · Legal · Dar es Salaam</p>
+        <p class="kicker">Tax · Accounting · Legal &amp; Secretarial Services</p>
         <h1 id="hero-h">Your trusted partner in every decision.</h1>
         <p>Tax, accounting and legal advice from one Dar es Salaam firm, so every business decision is checked from every side before you make it.</p>
         <div class="go"><a class="btn" href="#book">Book a consultation</a><a class="tlink" href="https://wa.me/255755554343">Chat on WhatsApp</a></div>
@@ -457,7 +467,7 @@ footer img{width:110px;height:auto}
     </div></section>
   </div>
 </main>
-<footer><div class="wrap"><img src="assets/logo-white.png" alt="LinkEdge Advisory Ltd" width="520" height="346"><span>Mount Ukombozi House, 6th Floor, Kawawa Road, Kinondoni Morocco</span><span>LinkEdge Advisory Limited · Company Reg. No. 206886714</span><span>© 2026</span></div></footer>
+<footer><div class="wrap"><img src="assets/logo-white.png" alt="LinkEdge Advisory Ltd" width="520" height="346"><span>Mount Ukombozi House, 6th Floor, Kawawa Road, Kinondoni Morocco</span><span>© 2026</span></div></footer>
 
 <script src="scrollcraft.js"></script>
 <script>
